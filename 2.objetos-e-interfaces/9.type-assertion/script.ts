@@ -1,0 +1,27 @@
+interface Produto {
+  nome: string;
+  preco: number;
+}
+
+async function fetchProduto() {
+  const response = await fetch ("https://api.origamid.dev/json/notebook.json");
+  return response.json();
+}
+
+async function handleProduto() {
+  const produto = await fetchProduto() as Produto;
+  console.log(produto);
+}
+
+handleProduto();
+
+const video = document.querySelector('video')!;
+
+video.volume;
+
+document.querySelector('a')!.href = 'https://origamid.com';
+
+const video1 = document.querySelector('.player') as HTMLVideoElement;
+const video2 = <HTMLVideoElement>document.querySelector('.player');
+const video3 = document.querySelector<HTMLVideoElement>('.player');
+const video4 = document.querySelector('.player');

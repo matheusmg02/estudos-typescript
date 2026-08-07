@@ -4,14 +4,13 @@ function normalizar(valor) {
         return valor.trim().toLowerCase();
     }
     else {
-        return valor.map(item => item.trim().toLowerCase());
+        return valor.map((item) => item.trim().toLowerCase());
     }
 }
-console.log(normalizar("  Produto  "));
-console.log(normalizar(['Banana', 'Uva']));
+console.log(normalizar(' Produto '));
+console.log(normalizar(['Banana', 'UVA   ']));
 function $(seletor) {
     return document.querySelector(seletor);
 }
 $('a');
-$('video')?.volume;
 $('.item');

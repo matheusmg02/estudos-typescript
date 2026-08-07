@@ -1,11 +1,11 @@
 "use strict";
-function ceilNumber(n) {
-    if (typeof n === 'number') {
-        return Math.ceil(n);
+function ceilNumber(value) {
+    if (typeof value === 'number') {
+        return Math.ceil(value);
     }
     else {
-        return Math.ceil(Number(n)).toString();
+        return String(Math.ceil(Number(value)));
     }
 }
-console.log(ceilNumber(2.3));
-console.log(ceilNumber(2.3));
+console.log(ceilNumber(10.1));
+console.log(ceilNumber('10.1'));

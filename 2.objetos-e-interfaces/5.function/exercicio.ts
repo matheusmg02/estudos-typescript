@@ -1,12 +1,12 @@
-function ceilNumber(n: number): number;
-function ceilNumber(n: string): string;
-function ceilNumber(n: number| string): number | string {
-  if(typeof n === 'number') {
-    return Math.ceil(n);
+function ceilNumber(value: number): number;
+function ceilNumber(value: string): string;
+function ceilNumber(value: number | string): number | string {
+  if(typeof value === 'number') {
+    return Math.ceil(value);
   } else {
-    return Math.ceil(Number(n)).toString();
+    return String(Math.ceil(Number(value)))
   }
 }
 
-console.log(ceilNumber(2.3))
-console.log(ceilNumber(2.3))
+console.log(ceilNumber(10.1))
+console.log(ceilNumber('10.1'))
